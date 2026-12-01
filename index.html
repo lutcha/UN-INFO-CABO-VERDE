@@ -2066,7 +2066,7 @@ function renderReport(){
     <div class="report-card span-3"><div class="report-label">${t('reportTotalProjects')}</div><div class="report-value">${totalProjects}</div><div class="report-note">${reportYear}</div></div>
     <div class="report-card span-3"><div class="report-label">${t('reportTotalAvailable')}</div><div class="report-value">${fmtMoney(kAvail)}</div><div class="report-note">USD</div></div>
     <div class="report-card span-3"><div class="report-label">${t('reportTotalExpenditure')}</div><div class="report-value">${fmtMoney(kExp)}</div><div class="report-note">USD</div></div>
-    <div class="report-card span-3"><div class="report-label">${t('reportExecution')}</div><div class="report-value">${fmtPct(execution)}</div><div class="report-note">${fmtMoney(kReq)} ${t('colReq').toLowerCase()}<br>${agencySet.size} ${t('reportAgencies')} · ${focalSet.size} ${t('reportFocalPoints')}</div></div>
+    <div class="report-card span-3"><div class="report-label">${t('reportExecution')}</div><div class="report-value">${fmtPct(execution)}</div><div class="report-note">${fmtMoney(kReq)} ${t('colReq').toLowerCase()}<br>${agencySet.size} ${t('reportAgencies')}${(focalSet.size)?' · '+(focalSet.size)+' '+t('reportFocalPoints'):''}</div></div>
   `;
 
   const agencyFinance={};
