@@ -115,7 +115,10 @@
         "export_2026-12-01.csv",
         "Export_Required_Available_and_Expenditure_by_UN_Entity_2026-12-01.csv",
         "Export_Funding_gap_by_UN_Entity_2026-12-01.csv",
-        "Export_Programmatic_Interventions_by_UN_Entity_2026-12-01.csv"
+        "Export_Programmatic_Interventions_by_UN_Entity_2026-12-01.csv",
+        "Export_Delivery_Rate_in_Cabo_Verde_2026-12-01.csv",
+        "Export_Required_Available_and_Expenditure_per_Year_2026-12-01.csv",
+        "Export_Required_Available_and_Expenditure_by_Output_2026-12-01.csv"
       ]
     }
   ]
