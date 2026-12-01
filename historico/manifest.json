@@ -107,6 +107,13 @@
         "Indicator_Export_2026-11-26.csv",
         "export_2026-11-26.csv"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "files": [
+        "Indicator_Export_2026-12-01.csv",
+        "export_2026-12-01.csv"
+      ]
     }
   ]
 }
