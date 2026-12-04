@@ -121,6 +121,17 @@
         "Export_Required_Available_and_Expenditure_by_Output_2026-12-01.csv",
         "cf-plan-1511-funding-values-2026-12-01T16_56_59.910Z.csv"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "files": [
+        "Export_Delivery_Rate_in_Cabo_Verde_2026-12-04.csv",
+        "Export_Required_Available_and_Expenditure_by_Outcome_2026-12-04.csv",
+        "Export_Required_Available_and_Expenditure_by_Output_2026-12-04.csv",
+        "Export_Required_Available_and_Expenditure_per_Year_2026-12-04.csv",
+        "Indicator_Export_2026-12-04.csv",
+        "export_2026-12-04.csv"
+      ]
     }
   ]
 }
